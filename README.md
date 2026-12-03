@@ -39,7 +39,7 @@ AI / ML	Claude scikit-learn · LLM-integrated systems
 
 <br/><br/>
 
-<img src="AWSEBadge.png" height="110px" alt="AWS"/> &nbsp;&nbsp;<img src="Screenshot 2026-06-03 114617.png" height="110px" alt="AZ-900"/> <img src="Screenshot 2026-06-03 114608.png" height="110px" alt="AZ-204"/> </div>
+<img src="AWSEBadge.png" height="110px" alt="AWS"/> &nbsp;&nbsp;<img src="az900.png" height="110px" alt="AZ-900"/><img src="Screenshot 2026-06-03 114608.png" height="110px" alt="AZ-204"/> <img src="Oracle.png" height="110px" alt="oracle"/> </div>
 🔭 Currently
 yaml
 building:   "AI-integrated full-stack systems"
