@@ -40,12 +40,7 @@ AI / ML	Claude scikit-learn · LLM-integrated systems
 <br/><br/>
 
 <img src="az204.png" height="110px" alt="az-204"/> &nbsp;&nbsp;<img src="az900.png" height="110px" alt="AZ-900"/> <img src="claudecc.png" height="110px" alt="claude"/><img src="AWSEBadge.png" height="110px" alt="AWS"/> <img src="Oracle.png" height="110px" alt="oracle"/><img src="gg.avif" height="110px" alt="Google Gemini"/></div>
-🔭 Currently
-yaml
-building:   "AI-integrated full-stack systems"
-learning:   "Cloud architecture & agentic AI"
-practicing: "DSA on LeetCode · Codeforces · CodeChef"
-open_to:    "Backend / Full-stack / AI engineering roles"
+
 <div align="center"> <br/>
 
 <a href="https://www.linkedin.com/in/b-lakshmi-narayanan/"><img src="https://img.shields.io/badge/%F0%9F%93%A9%20Let's%20build%20something%20together-1D9E75?style=for-the-badge"/></a>
